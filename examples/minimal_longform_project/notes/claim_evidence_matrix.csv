@@ -1,0 +1,3 @@
+claim_id,claim,draft_section,source_id,citation_key,support_level,evidence_summary,limitation,verification_status,action
+C1,"A lightweight evidence log can make revision more traceable.","drafts/example_draft.md#paragraph-1",SOURCE_A,SOURCE_A_TODO,missing,"Placeholder only; no real source has been checked.","No evidence yet.",unverified,"Find and read a real source before publication."
+C2,"Tracking every minor wording choice would be too heavy for many long-form projects.","drafts/example_draft.md#paragraph-2",NONE,,missing,"No source selected.","May be an editorial judgment rather than factual claim.",unverified,"Decide whether to source, soften, or remove."

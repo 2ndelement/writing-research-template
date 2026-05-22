@@ -1,0 +1,34 @@
+.DS_Store
+Thumbs.db
+
+# Local editor and OS state
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python and notebook cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary writing artifacts
+*.tmp
+*.bak
+~$*
+
+# Private or large source material
+private/
+paid-pdfs/
+large-data/
+*.pdf
+*.docx
+*.pptx
+*.key
+*.zip
+*.tar
+*.tar.gz
+
+# Generated caches
+.cache/
+.temp/
